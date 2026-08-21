@@ -31,4 +31,4 @@ A simple notification system that displays interactive pop-up alerts for differe
 
 ## Live Demo
 
-View Live Site: YOUR-LIVE-LINK-HERE
+View Live Site: https://akotridou.github.io/toast-notifications/
