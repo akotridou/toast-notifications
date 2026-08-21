@@ -1,0 +1,125 @@
+body { 
+    background: linear-gradient(135deg, #1b1235, #4b1d5a, #16213e); 
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+button {
+    padding: 10px 25px;
+    margin: 10px;
+    width: 150px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+.toasts {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+}
+
+.toast{
+    position: relative;
+    width: 350px;
+    height: 30px;
+    background: white;
+    margin: 10px 0;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.toast::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 4px;
+    background: green;
+    animation: progress 3s linear forwards;
+}
+
+@keyframes progress {
+    from {
+        width: 100%;
+    }
+
+    to {
+        width: 0%;
+    }
+}
+
+.toast.error::after {
+    background: red;
+}
+
+.toast.invalid::after {
+    background: orange;
+}
+
+.success-icon {
+    color: green;
+    font-size: 25px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.error-icon {
+    color: red;
+    font-size: 25px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.invalid-icon {
+    color: orange;
+    font-size: 25px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+@media (max-width: 900px) {
+    .toast {
+        width: 300px;
+    }
+}
+
+@media (max-width: 600px) {
+    .toast {
+        width: 90%;
+    }
+
+    .toasts {
+        right: 10px;
+        left: 10px;
+        bottom: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    button {
+        width: 110px;
+        padding: 10px;
+        margin: 5px;
+    }
+}
