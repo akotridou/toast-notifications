@@ -2,6 +2,10 @@
 
 A simple notification system that displays interactive pop-up alerts for different user actions.
 
+## Live Demo
+
+View Live Site: https://akotridou.github.io/toast-notifications/
+
 ## Features
 
 - Success, error, and invalid notifications
@@ -26,9 +30,4 @@ A simple notification system that displays interactive pop-up alerts for differe
 - Using `setTimeout()`
 - Removing elements from the DOM
 - Working with CSS animations
-- Creating dynamic progress indicators
-- Responsive layouts
 
-## Live Demo
-
-View Live Site: https://akotridou.github.io/toast-notifications/
